@@ -34,4 +34,4 @@ Umbrella: open-bricks
 
 ## Related projects
 
-- [COMA](https://github.com/ellmos-ai/coma): Local file-based job coordination and agent process startup/status, complementary to MemoryHooker's session-memory hooks.
+- [COMA](https://github.com/open201miles/coma): Local file-based job coordination and agent process startup/status, complementary to MemoryHooker's session-memory hooks.

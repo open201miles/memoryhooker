@@ -34,7 +34,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/memoryhooker"
+    "repository": "https://github.com/open201miles/memoryhooker"
   },
   "adapters": [],
   "repo_aliases": [

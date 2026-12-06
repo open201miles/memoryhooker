@@ -1,5 +1,5 @@
 # =============================================================================
-# Third-Party Licenses - memoryhooker (ellmos-ai/memoryhooker)
+# Third-Party Licenses - memoryhooker (open201miles/memoryhooker)
 # =============================================================================
 # memoryhooker is licensed under the MIT License.
 # Canonical Notice: NOTICE
@@ -15,7 +15,7 @@
 
 hook-master
 License: MIT
-URL: https://github.com/ellmos-ai/hook-master/blob/main/LICENSE
+URL: https://github.com/open201miles/hook-master/blob/main/LICENSE
 Description: Host-agnostic lifecycle hook provider contracts, base classes, and hook invariants.
 
 Python Standard Library

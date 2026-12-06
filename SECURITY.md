@@ -17,7 +17,7 @@ We take the security of local AI workflows and developer memory infrastructure s
 > **Do NOT file public GitHub issues for security vulnerabilities.** Do not include secrets, memory contents, internal local paths, hook payloads, or database files in a public issue.
 
 ### Private Reporting Channels
-1. **GitHub Security Advisories (Recommended):** Submit a confidential advisory report directly via the **Security** tab of the [`ellmos-ai/memoryhooker`](https://github.com/ellmos-ai/memoryhooker/security/advisories) repository.
+1. **GitHub Security Advisories (Recommended):** Submit a confidential advisory report directly via the **Security** tab of the [`open201miles/memoryhooker`](https://github.com/open201miles/memoryhooker/security/advisories) repository.
 2. **Security Contact:** Alternatively, contact the security stewards directly at `security@ellmos.ai` or `security@open-bricks.org`.
 
 ### Information to Include

@@ -2,7 +2,7 @@
 
 # MemoryHooker
 
-[![CI](https://github.com/ellmos-ai/memoryhooker/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/memoryhooker/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/memoryhooker/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/memoryhooker/actions/workflows/ci.yml)
 [![Version](https://img.shields.io/badge/version-0.3.3-blue.svg)](pyproject.toml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](pyproject.toml)
@@ -432,7 +432,7 @@ MemoryHooker ist eine Kernkomponente des `ellmos-ai`-Ökosystems unter dem Open-
 | **Lifecycle-Hooks & Orchestrierung**| `workflowhooker` | Deklarative Workflow-Hooks und Orchestrierungs-Auslöser für Agenten-Pipelines |
 | **Kern- & Grundsatz-Protokolle** | `ellmos-core` | Kern-Fähigkeitsdeskriptoren, Modulverträge und grundlegende Abstraktionen |
 | **Multi-Agenten-Zustandssicherung** | `clutch` | Agenten-Zustandssicherung, Ausführungs-Snapshots und Kontext-Kompaktierung |
-| **Lokale Agentenjob-Koordination** | [COMA](https://github.com/ellmos-ai/coma) | Lokale dateibasierte Jobkoordination sowie Start und Statusabfrage für Agentenprozesse; ergänzt MemoryHookers Sitzungs-Gedächtnis-Hooks. |
+| **Lokale Agentenjob-Koordination** | [COMA](https://github.com/open201miles/coma) | Lokale dateibasierte Jobkoordination sowie Start und Statusabfrage für Agentenprozesse; ergänzt MemoryHookers Sitzungs-Gedächtnis-Hooks. |
 | **Planung & Ausführung** | `ellmos-scheduler` | Lokaler Cron-, Intervall- und autoritätsgepachteter Hintergrund-Job-Runner |
 | **Steuerung & Governance** | `ellmos-controlcenter-mcp` | Fähigkeits-Routing, Stack-Erkennung und Werkzeug-Mediation |
 | **Code-Intelligenz** | `ellmos-codecommander-mcp` | Strukturelle Code-Manipulation, Import-Diagnostik und AST-Analyse |

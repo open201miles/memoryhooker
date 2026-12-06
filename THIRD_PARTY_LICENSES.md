@@ -1,6 +1,6 @@
 # Third-Party Licenses & Transparency Notice
 
-> **Project:** `ellmos-ai/memoryhooker`<br/>
+> **Project:** `open201miles/memoryhooker`<br/>
 > **Audited:** 2026-11-02<br/>
 > **Repository License:** [MIT License](LICENSE)<br/>
 > **Canonical Attribution:** [NOTICE](NOTICE)<br/>
@@ -27,7 +27,7 @@ Furthermore, `memoryhooker` enforces an uncompromising **Zero-Egress & Data Priv
 
 | Package / Tool | Role / Functional Scope | License | Project Repository / Source |
 |:---|:---|:---|:---|
-| **hook-master** | Host-agnostic lifecycle hook provider contracts, base classes, and hook invariants | [MIT](https://github.com/ellmos-ai/hook-master/blob/main/LICENSE) | [ellmos-ai/hook-master](https://github.com/ellmos-ai/hook-master) |
+| **hook-master** | Host-agnostic lifecycle hook provider contracts, base classes, and hook invariants | [MIT](https://github.com/open201miles/hook-master/blob/main/LICENSE) | [open201miles/hook-master](https://github.com/open201miles/hook-master) |
 | **Python Standard Library** | Core engine, SQLite FTS5 querying (`sqlite3`), token sanitization (`re`), cryptographic digests (`hashlib`), file traversal (`pathlib`), JSON state persistence (`json`), CLI parsing (`argparse`), typing & dataclasses | [PSFL-2.0](https://docs.python.org/3/license.html) | [python/cpython](https://github.com/python/cpython) |
 
 ---

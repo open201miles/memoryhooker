@@ -18,7 +18,7 @@ try:
 except ImportError as err:
     raise ImportError(
         "hook_master is required for memoryhooker provider invariants. "
-        "Please ensure 'hook-master' is installed (e.g. from https://github.com/ellmos-ai/hook-master)."
+        "Please ensure 'hook-master' is installed (e.g. from https://github.com/open201miles/hook-master)."
     ) from err
 
 __all__ = [

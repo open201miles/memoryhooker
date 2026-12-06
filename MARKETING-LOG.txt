@@ -1,8 +1,8 @@
-# MARKETING-LOG.txt — ellmos-ai/memoryhooker
+# MARKETING-LOG.txt — open201miles/memoryhooker
 
 ## 2026-10-01 — Pfad B Visual Architecture, ASCII 4-View Topology Projection, 18-Point Navigation Parity & Level 1 SBOM Re-Audit
 
-- **Wahlkriterium**: `ellmos-ai/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/ellmos-ai/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path b` (Kandidat #1 der sauberen öffentlichen Repositories auf `main`, Ruhezustand 50.3h > 24.0h Cooldown; letzter Pfad B Check am 2026-09-23). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks, Cooldown-Check bestanden.
+- **Wahlkriterium**: `open201miles/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/open201miles/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path b` (Kandidat #1 der sauberen öffentlichen Repositories auf `main`, Ruhezustand 50.3h > 24.0h Cooldown; letzter Pfad B Check am 2026-09-23). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks, Cooldown-Check bestanden.
 - **Version-Freeze Disziplin (T-20260920-167562623)**: Version `0.3.3` in `pyproject.toml`, `ellmos-module.v2.json`, und Quelltexten strikt unverändert beibehalten; kein Version-Bump; alle Erweiterungen unter `## [Unreleased]` in `CHANGELOG.md` dokumentiert.
 - **Pfad B Schwerpunkte**:
   1. **Four-View Architectural Topology Projection**:
@@ -22,13 +22,13 @@
   6. **Rechtlicher Hinweis (§ 521 BGB) & Sicherheits-SLA**:
      - Gesetzlicher Haftungsausschluss gemäß deutschem Schenkungs- und Gefälligkeitsrecht (§ 521 BGB) und verbindliche 48h-SLA in Abschnitt 18 verankert.
   7. **Remote Topics & Canonical Homepage**:
-     - Volle 20/20 GitHub-Topics-Sättigung via `gh repo edit` und kanonische Homepage-URL `https://github.com/ellmos-ai/memoryhooker#readme` gesetzt.
+     - Volle 20/20 GitHub-Topics-Sättigung via `gh repo edit` und kanonische Homepage-URL `https://github.com/open201miles/memoryhooker#readme` gesetzt.
   8. **Kontext-Index & Test-Erweiterung**:
      - `llms.txt` aktualisiert (Stand 2026-10-01, 213 Basistests). Badges synchronisiert.
 
 ## 2026-09-29 — Pfad A Technische Hygiene, CI-Workflow-Härtung, NOTICE-Attribution & Level-1-SBOM-Text-Begleitdatei
 
-- **Wahlkriterium**: `ellmos-ai/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/ellmos-ai/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path a` (Kandidat #1 der sauberen kanonischen Repositories auf `main`, Ruhezustand 128h > 24.0h Cooldown; letzter Pfad A Check vor 8 Tagen am 2026-09-21). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks via `lock_status.py` (UNLOCKED), Cooldown-Check bestanden.
+- **Wahlkriterium**: `open201miles/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/open201miles/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path a` (Kandidat #1 der sauberen kanonischen Repositories auf `main`, Ruhezustand 128h > 24.0h Cooldown; letzter Pfad A Check vor 8 Tagen am 2026-09-21). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks via `lock_status.py` (UNLOCKED), Cooldown-Check bestanden.
 - **Version-Freeze Disziplin (T-20260920-167562623)**: Version `0.3.3` in `pyproject.toml`, `ellmos-module.v2.json`, und Quelltexten strikt unverändert beibehalten; kein Version-Bump; alle Erweiterungen unter `## [Unreleased]` in `CHANGELOG.md` dokumentiert.
 - **Pfad A Schwerpunkte**:
   1. **CI/CD Lifecycle Workflows**:
@@ -61,7 +61,7 @@
 
 ## 2026-09-14 — Bilingual README Architecture, Comparative Matrix & Discoverability Audit (v0.3.3)
 
-- **Wahlkriterium**: `ellmos-ai/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/ellmos-ai/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path b` (Kandidat #1, Ruhezustand >340h > 24.0h Cooldown; älteste Pfad B Prüfung in Warteschlange). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks, Cooldown-Check bestanden.
+- **Wahlkriterium**: `open201miles/memoryhooker` (`C:\_Local_DEV\repos\memoryhooker-public`, Remote `https://github.com/open201miles/memoryhooker.git`, Branch `main`) ausgewählt laut `_tools/repo_radar.py candidates --path b` (Kandidat #1, Ruhezustand >340h > 24.0h Cooldown; älteste Pfad B Prüfung in Warteschlange). 100% sauberer Git-Zustand auf Branch `main`, 0 aktive Locks, Cooldown-Check bestanden.
 - **Status & Reifegrad**: Stable Beta v0.3.3; 180+ automatisierte Unit-, Verhaltens- und Vertragstests grün (100% pass), Zero-Dependency Standardbibliothek-Kern (0 externe Runtime-Abhängigkeiten), Multi-Backend-Kette (USMC kuratierte Fakten/Lessons/Working Memory, Gardener SQLite FTS5, Markdown Files mit normalisiertem TF-Coverage Ranking), deterministische Sanitization Boundary (Regex-Redigierung sensibler Token und lokaler Pfade), strikte Längenbegrenzungen, sitzungsbasierte Limits mit Cooldown und automatischer Tages-TTL, opt-in SHA-256 Change Gate, und geführte `diagnose` / `clear` CLI-Kommandos.
 - **Pfad B Schwerpunkte**:
   1. Direkte Verankerung der 4 Zielgruppen (Personas) in der bilingualen README-Architektur (`README.md` & `README_de.md`) mit dedizierten Ankerzielen (`#target-personas--discoverability` und `#zielgruppen--auffindbarkeit`).

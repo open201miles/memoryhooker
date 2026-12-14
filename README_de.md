@@ -251,7 +251,7 @@ Ein reservierter Adapter für zukünftige BACH-Ökosystem-Integrationen. Reagier
 | `INV-SPAM-07` | **Sitzungs-Ratenbegrenzung & Tages-TTL** | SessionState-Controller | Erzwingt `max_injections_per_session` und `cooldown_seconds`. Der Sitzungsstatus setzt sich über Kalendertage automatisch zurück (`state_date`). |
 | `INV-FAILOPEN-08` | **Fail-Open Fehlertoleranz für Hooks** | Ausnahme-Isolationsgrenzen | Fehlende Konfigurationen, nicht erreichbare Backends oder defekte Statusdateien enden sauber mit Statuscode 0 ohne Ausgabe und bringen Agenten nie zum Absturz. |
 | `INV-LLM-09` | **Bilinguale Parität & LLM-Indexierung** | Dokumentations-Architektur | Vollständige 18-Punkte-Anker-Parität zwischen Englisch (`README.md`) und Deutsch (`README_de.md`), gepaart mit strukturiertem [`llms.txt`](llms.txt). |
-| `INV-SLA-10` | **48-Stunden Antwort- & 5-Tage Triage-SLA** | Sicherheitsrichtlinie (`SECURITY.md`) | Dedizierte Sicherheitskanäle (`security@ellmos.ai`, `security@open-bricks.org`) mit verbindlicher 48-Stunden-Erstprüfungs- und 5-Tage-Triage-Zusage. |
+| `INV-SLA-10` | **48-Stunden Antwort- & 5-Tage Triage-SLA** | Sicherheitsrichtlinie (`SECURITY.md`) | GitHub Private Vulnerability Reporting mit Best-Effort-Zielen von 48 Stunden bis zur Erstprüfung und 5 Werktagen bis zur Triage; kein überwachtes Sicherheitspostfach. |
 
 ---
 
@@ -457,7 +457,7 @@ MemoryHooker führt ein geprüftes Inventar aller Laufzeitkomponenten und Entwic
 <a id="sec-15"></a><a id="security-policy--48h-sla"></a><a id="sicherheitsrichtlinie--48h-sla"></a>
 ## Sicherheitsrichtlinie & 48h-SLA
 
-MemoryHooker verfolgt eine strikte Richtlinie zur Offenlegung von Sicherheitslücken in [`SECURITY.md`](SECURITY.md). Wir verpflichten uns zu einer **48-Stunden-Reaktions-SLA** und einem **5-Werktage-Triage-Fenster** für vertrauliche Sicherheitsmeldungen über GitHub Security Advisories oder an `security@ellmos.ai` und `security@open-bricks.org`.
+MemoryHooker verfolgt eine strikte Richtlinie zur Offenlegung von Sicherheitslücken in [`SECURITY.md`](SECURITY.md). Vertrauliche Sicherheitsmeldungen laufen über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/memoryhooker/security/advisories/new); es gibt kein überwachtes Sicherheitspostfach. Wir streben eine **Reaktion binnen 48 Stunden** und ein **5-Werktage-Triage-Fenster** an (Best Effort, keine vertragliche SLA).
 
 ---
 

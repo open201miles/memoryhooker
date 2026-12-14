@@ -251,7 +251,7 @@ A reserved adapter for upcoming BACH ecosystem integration. Currently fails open
 | `INV-SPAM-07` | **Session Rate Limiting & Daily TTL** | SessionState Controller | Enforces `max_injections_per_session` and `cooldown_seconds`. Session state resets automatically across calendar days (`state_date`). |
 | `INV-FAILOPEN-08` | **Fail-Open Hook Fault Tolerance** | Exception Isolation Boundaries | Missing configurations, unavailable backends, or corrupt state files exit cleanly with status code 0 and empty output, never crashing agent turns. |
 | `INV-LLM-09` | **Bilingual Parity & LLM Indexing** | Documentation Architecture | Full 18-point anchor parity between English (`README.md`) and German (`README_de.md`), paired with structured [`llms.txt`](llms.txt). |
-| `INV-SLA-10` | **48-Hour Response & 5-Day Triage SLA** | Security Policy (`SECURITY.md`) | Dedicated security channels (`security@ellmos.ai`, `security@open-bricks.org`) committed to 48-hour response and 5-business-day triage SLA. |
+| `INV-SLA-10` | **48-Hour Response & 5-Day Triage SLA** | Security Policy (`SECURITY.md`) | GitHub Private Vulnerability Reporting with best-effort targets of a 48-hour response and 5-business-day triage; no monitored security mailbox. |
 
 ---
 
@@ -459,7 +459,7 @@ MemoryHooker maintains an audited inventory of runtime components and developer 
 <a id="sec-15"></a><a id="security-policy--48h-sla"></a><a id="sicherheitsrichtlinie--48h-sla"></a>
 ## Security Policy & 48h SLA
 
-MemoryHooker maintains a strict vulnerability disclosure policy in [`SECURITY.md`](SECURITY.md). We commit to a **48-hour response SLA** and a **5-business-day triage window** for confidential security disclosures submitted through GitHub Security Advisories or to `security@ellmos.ai` and `security@open-bricks.org`.
+MemoryHooker maintains a strict vulnerability disclosure policy in [`SECURITY.md`](SECURITY.md). Confidential security disclosures go through [GitHub Private Vulnerability Reporting](https://github.com/open201miles/memoryhooker/security/advisories/new); there is no monitored security mailbox. We aim for a **48-hour response** and a **5-business-day triage window** (best effort, not a contractual SLA).
 
 ---
 

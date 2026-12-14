@@ -370,6 +370,18 @@ def test_statutory_disclaimer_521_bgb():
     assert "521 BGB" in readme_en
     assert "521 BGB" in readme_de
 
+    # PVR is enabled here: the advisory form is the channel, the dead mailboxes are gone (2026-12-14).
+    dead = ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com")
+    for rel in ("SECURITY.md", "CONTRIBUTING.md", "README.md", "README_de.md"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        for domain in dead:
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
+    security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    assert "https://github.com/open201miles/memoryhooker/security/advisories/new" in security
+    assert "best-effort maintainer targets" in security
+    for text in (readme_en, readme_de):
+        assert "security/advisories/new" in text
+
 
 def test_codex_powershell_exit_code_wrapper_documented():
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")

@@ -379,3 +379,17 @@ def test_codex_powershell_exit_code_wrapper_documented():
     assert "$global:LASTEXITCODE" in readme_de
     assert "commandWindows" in readme_en
     assert "commandWindows" in readme_de
+
+
+def test_no_undeliverable_security_contacts():
+    """PVR is enabled here: the advisory form is the channel, the dead mailboxes are gone."""
+    dead = ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com")
+    for rel in ("SECURITY.md", "CONTRIBUTING.md", "README.md", "README_de.md"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        for domain in dead:
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
+    security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    assert "https://github.com/open201miles/memoryhooker/security/advisories/new" in security
+    assert "best-effort maintainer targets" in security
+    for rel in ("README.md", "README_de.md"):
+        assert "security/advisories/new" in (ROOT / rel).read_text(encoding="utf-8")

@@ -6,6 +6,7 @@ All notable public changes are documented in this file.
 
 ### Fixed
 
+- Dead contact addresses removed (2026-12-14): `SECURITY.md`, `README.md` and `README_de.md` no longer name the retired security mailboxes, which do not deliver. Private vulnerability reporting is enabled for this repository, so the GitHub advisory form is the reporting channel; there is no monitored security mailbox. The 48-hour / 5-business-day times (`INV-SLA-10`) are best-effort maintainer targets, not a contractual SLA. Badges are unchanged. New contract test `test_no_undeliverable_security_contacts`; older changelog entries stay historical.
 - The `hook-master` pin in `pyproject.toml` moves from `75e1aef` to `b9e15ec`. The README has documented the
   exit-code-preserving `commandWindows` wrapper for Codex on Windows since 2026-11-02, but the pinned commit predates
   it, so an installation from the pin generated the unwrapped form. `tests/test_codex_powershell.py` now asserts the

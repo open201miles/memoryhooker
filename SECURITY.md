@@ -14,11 +14,11 @@
 We take the security of local AI workflows and developer memory infrastructure seriously. If you discover a potential vulnerability in `memoryhooker`, please report it responsibly.
 
 > [!IMPORTANT]
-> **Do NOT file public GitHub issues for security vulnerabilities.** Do not include secrets, memory contents, internal local paths, hook payloads, or database files in a public issue.
+> **Do NOT put vulnerability details into public GitHub issues.** Do not include secrets, memory contents, internal local paths, hook payloads, or database files in a public issue.
 
 ### Private Reporting Channels
-1. **GitHub Security Advisories (Recommended):** Submit a confidential advisory report directly via the **Security** tab of the [`open201miles/memoryhooker`](https://github.com/open201miles/memoryhooker/security/advisories) repository.
-2. **Security Contact:** Alternatively, contact the security stewards directly at `security@ellmos.ai` or `security@open-bricks.org`.
+1. **GitHub Private Vulnerability Reporting (Recommended):** Submit a confidential advisory report directly via the [advisory form](https://github.com/open201miles/memoryhooker/security/advisories/new) on the **Security** tab of `open201miles/memoryhooker`.
+2. **No security mailbox:** There is currently no monitored security mailbox; please do not report by e-mail.
 
 ### Information to Include
 - Affected version of `memoryhooker` and Python runtime environment.
@@ -27,10 +27,12 @@ We take the security of local AI workflows and developer memory infrastructure s
 - Minimal synthetic reproduction steps (using synthetic test directories or mock databases—never real user data).
 - Potential security impact and classification.
 
-### Response & Triage SLA
+### Response & Triage Targets
 - **Initial Response:** Within **48 hours** of receiving the report.
 - **Vulnerability Triage & Assessment:** Within **5 business days**.
 - **Fix & Disclosure Coordination:** Remediation patches are prepared in private forks and coordinated before public release notes are published.
+
+These are best-effort maintainer targets, not a contractual guarantee.
 
 ---
 

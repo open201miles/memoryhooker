@@ -4,6 +4,10 @@ All notable public changes are documented in this file.
 
 ## [Unreleased]
 
+### Verification documentation (2026-12-16)
+
+- Updated both README languages after the full suite collected 260 tests: 259 passed and 1 symlink test was skipped because this host does not permit symlink creation.
+
 ### Fixed
 
 - Dead contact addresses removed (2026-12-14): `SECURITY.md`, `README.md` and `README_de.md` no longer name the retired security mailboxes, which do not deliver. Private vulnerability reporting is enabled for this repository, so the GitHub advisory form is the reporting channel; there is no monitored security mailbox. The 48-hour / 5-business-day times (`INV-SLA-10`) are best-effort maintainer targets, not a contractual SLA. Badges are unchanged. `test_statutory_disclaimer_521_bgb` now also forbids the dead addresses and requires the advisory link (no new test, so the documented test count stays unchanged); older changelog entries stay historical.

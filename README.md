@@ -7,8 +7,8 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](pyproject.toml)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-228%20passed%20%7C%20100%25%20green-brightgreen)](#sec-12)
-[![Verified: 2026-11-02](https://img.shields.io/badge/verified-2026--11--02-blue.svg)](#sec-12)
+[![Tests](https://img.shields.io/badge/tests-259%20passed%20%7C%201%20skipped%20%7C%20260%20collected-brightgreen)](#sec-12)
+[![Verified: 2026-12-16](https://img.shields.io/badge/verified-2026--12--16-blue.svg)](#sec-12)
 [![Notice](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Security](https://img.shields.io/badge/security-Local--First-green.svg)](SECURITY.md)
@@ -418,7 +418,7 @@ python -m ruff check .
 python -m compileall -q memoryhooker tests
 ```
 
-Over 213 automated unit, integration, behavioral, and contract tests validate incremental retrieval, FTS5 queries, USMC table curation, deterministic redaction, session rate limiting, and manifest parity with 100% green status.
+The suite collected 260 tests: 259 passed and 1 symlink test was skipped because this host does not permit symlink creation. Coverage includes retrieval, FTS5 queries, USMC curation, redaction, session limits, and manifest parity.
 
 ---
 

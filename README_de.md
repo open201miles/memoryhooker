@@ -7,8 +7,8 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](pyproject.toml)
 [![Lizenz](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-228%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen)](#sec-12)
-[![Geprüft: 2026-11-02](https://img.shields.io/badge/gepr%C3%BCft-2026--11--02-blue.svg)](#sec-12)
+[![Tests](https://img.shields.io/badge/tests-259%20bestanden%20%7C%201%20%C3%BCbersprungen%20%7C%20260%20gesammelt-brightgreen)](#sec-12)
+[![Geprüft: 2026-12-16](https://img.shields.io/badge/gepr%C3%BCft-2026--12--16-blue.svg)](#sec-12)
 [![Notice](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Reiner%20Text-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Sicherheit](https://img.shields.io/badge/security-Local--First-green.svg)](SECURITY.md)
@@ -416,7 +416,7 @@ python -m ruff check .
 python -m compileall -q memoryhooker tests
 ```
 
-Über 213 automatisierte Unit-, Integrations-, Verhaltens- und Vertragstests validieren inkrementelles Retrieval, FTS5-Abfragen, USMC-Tabellenkuratierung, deterministische Redigierung, Sitzungsbegrenzung und Manifest-Parität mit 100% grünem Status.
+Die Suite sammelte 260 Tests: 259 bestanden, ein Symlink-Test wurde übersprungen, weil dieser Host keine Symlinks anlegen darf. Abgedeckt sind Retrieval, FTS5-Abfragen, USMC-Kuratierung, Redigierung, Sitzungsbegrenzung und Manifest-Parität.
 
 ---
 

@@ -55,7 +55,7 @@ Furthermore, `memoryhooker` enforces an uncompromising **Zero-Egress & Data Priv
 | **INV-SPAM-07** | Session injection caps, cooldown, and calendar-day TTL protection | **PASS** | `max_injections_per_session`, cooldown timer, and daily TTL reset |
 | **INV-FAILOPEN-08** | Resilient fail-open behavior; hooks never crash calling harness | **PASS** | All exceptions trapped and logged gracefully; silent exit on errors |
 | **INV-LLM-09** | Machine-readable `llms.txt` index for AI agent and tool integration | **PASS** | `llms.txt` maintained at repository root with structural metadata |
-| **INV-SLA-10** | Binding Dual Security Response SLA: 48h Response, 5d Triage | **PASS** | Documented in `SECURITY.md` and monitored continuously |
+| **INV-SLA-10** | Targeted Dual Security Response SLA: 48h Response, 5d Triage | **PASS** | Documented in `SECURITY.md` and monitored continuously |
 
 ---
 

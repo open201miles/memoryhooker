@@ -7,18 +7,13 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](pyproject.toml)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-259%20passed%20%7C%201%20skipped%20%7C%20260%20collected-brightgreen)](#sec-12)
-[![Verified: 2026-12-16](https://img.shields.io/badge/verified-2026--12--16-blue.svg)](#sec-12)
 [![Notice](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Security](https://img.shields.io/badge/security-Local--First-green.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-48h%20response%20%7C%205d%20triage-blue.svg)](SECURITY.md)
-[![Privacy](https://img.shields.io/badge/privacy-Zero--Egress-brightgreen.svg)](SECURITY.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](llms.txt)
-[![Third-Party: Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log](https://img.shields.io/badge/marketing--log-2026--11--02-blue.svg)](MARKETING-LOG.txt)
 
 [English](README.md) | [Deutsch](README_de.md)
@@ -38,7 +33,7 @@ MemoryHooker connects local memory sources (Markdown directories, SQLite FTS5 fu
 - [🏗️ System Architecture & Visual Topology](#system-architecture--visual-topology)
 - [🔄 End-to-End Lifecycle Sequence](#end-to-end-lifecycle-sequence)
 - [🎯 Target Personas & Discoverability](#target-personas--discoverability)
-- [⚖️ Comparative Matrix vs Alternatives](#comparative-matrix-vs-alternatives)
+- [At a glance](#at-a-glance)
 - [🧠 Memory Backends & Ranking](#memory-backends--ranking)
 - [🛡️ Governance & Runtime Invariants](#governance--runtime-invariants)
 - [🎛️ Modes & Configuration](#modes--configuration)
@@ -196,25 +191,24 @@ sequenceDiagram
 | **[PERSONA-03] Multi-Agent Swarm Orchestrators & Context Engineers** | Designing collaborative multi-agent architectures (BACH, USMC, Swarms). | Competing write operations corrupt state; noisy historical transcripts drown out curated lessons and architecture guidelines. | Read-only adapters for curated USMC/Gardener databases, transcript noise filtering, and deterministic multi-source deduplication. |
 | **[PERSONA-04] Compliance, Security & Enterprise DevOps Officers** | Regulating enterprise AI security boundaries and preventing data leakage. | Prompts and logs inadvertently expose secret API keys, internal paths, or unconstrained state growth across developer machines. | Deterministic regex redaction of secrets/tokens and paths, strict output caps, daily state TTL resets, and transparent audit logs. |
 
-**High-Intent Discovery Keywords & Topic Tags:** `coding-agent-memory-hook`, `local-first-memory-retrieval`, `llm-agent-hook-reminders`, `claude-code-memory-integration`, `codex-hook-memory`, `zero-egress-ai-memory`, `sqlite-fts5-agent-memory`, `deterministic-context-injection`, `privacy-safe-llm-hook`, `usmc-memory-backend`.
 
 ---
 
 <a id="sec-05"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenüber-alternativen"></a>
-## Comparative Matrix vs Alternatives
+## At a glance
 
-| Architectural Criterion | Invariant Reference | `memoryhooker` | Ad-hoc Scripts | Cloud Vector DB RAG | Chat History Buffer | MemGPT / Letta |
-|:---|:---|:---|:---|:---|:---|:---|
-| **License & Open Source** | Open Source | **MIT (100% Free)** | Unlicensed | Commercial SaaS | Built-in / None | Apache 2.0 / SaaS |
-| **Network Egress & Privacy** | `INV-LOCAL-01` | **100% Zero-Egress (0 Sockets)** | Variable | Cloud Vector DB RAG | Local Memory | Remote Server / Cloud |
-| **Storage Mutability** | `INV-READONLY-02` | **Strictly Read-Only (`mode=ro`)** | Uncontrolled | Managed Cloud | Ephemeral Prompt | Read/Write SQLite |
-| **Security & Privilege** | `INV-UNPRIV-03` | **Unprivileged (`RunAsInvoker`)** | Uncontrolled | API Token Exposure | Unisolated | Server / Daemon |
-| **Deterministic Redaction** | `INV-REDACT-04` | **Yes (Tokens/Paths -> `[redacted]`)**| None | None | None | None |
-| **Output Length Ceilings** | `INV-BOUND-05` | **Configurable Hard Ceilings** | None | Raw Payload | Context Cap | Complex Pagination |
-| **Deterministic Change Gate** | `INV-GATE-06` | **Yes (SHA-256 Suppression)** | None | None | None | LLM Self-Managed |
-| **Session Cap & Rate Limit** | `INV-SPAM-07` | **Yes (Caps, Cooldown, Daily TTL)**| None | Cost Limits | Window Cutoff | Daemon Rate Limit |
-| **Fault Tolerance & Safety** | `INV-FAILOPEN-08` | **Fail-Open (Never Crashes Turn)** | Fatal Errors | Network Failures | Context Loss | Daemon Crashes |
-| **Binding Security SLA** | `INV-SLA-10` | **Binding 48h Response SLA** | None | Commercial Tier | None | Community Best Effort |
+| Architectural Criterion | Invariant Reference | `memoryhooker` |
+|:---|:---|:---|
+| **License & Open Source** | Open Source | **MIT (100% Free)** |
+| **Network Egress & Privacy** | `INV-LOCAL-01` | **100% Zero-Egress (0 Sockets)** |
+| **Storage Mutability** | `INV-READONLY-02` | **Strictly Read-Only (`mode=ro`)** |
+| **Security & Privilege** | `INV-UNPRIV-03` | **Unprivileged (`RunAsInvoker`)** |
+| **Deterministic Redaction** | `INV-REDACT-04` | **Yes (Tokens/Paths -> `[redacted]`)**|
+| **Output Length Ceilings** | `INV-BOUND-05` | **Configurable Hard Ceilings** |
+| **Deterministic Change Gate** | `INV-GATE-06` | **Yes (SHA-256 Suppression)** |
+| **Session Cap & Rate Limit** | `INV-SPAM-07` | **Yes (Caps, Cooldown, Daily TTL)**|
+| **Fault Tolerance & Safety** | `INV-FAILOPEN-08` | **Fail-Open (Never Crashes Turn)** |
+| **Targeted Security SLA** | `INV-SLA-10` | **Targeted 48h Response SLA** |
 
 ---
 

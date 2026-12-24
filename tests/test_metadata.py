@@ -131,18 +131,12 @@ def test_target_personas_sections():
         assert "Multi-Agent Swarm" in doc or "Multi-Agent" in doc
         assert "Compliance" in doc
 
-    assert "High-Intent Discovery Keywords" in readme_en
-    assert "High-Intent Suchbegriffe" in readme_de
-
 
 def test_comparative_matrix_sections():
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
     for doc in (readme_en, readme_de):
-        assert "Cloud Vector DB RAG" in doc
-        assert "Chat History Buffer" in doc
-        assert "MemGPT" in doc
         assert "100% Zero-Egress" in doc
         assert "RunAsInvoker" in doc
 

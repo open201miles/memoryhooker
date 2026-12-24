@@ -57,5 +57,5 @@ Description: Fast Python linter and code formatter.
 # - INV-SPAM-07: PASS (Session injection caps, cooldown, and calendar-day TTL protection)
 # - INV-FAILOPEN-08: PASS (Resilient fail-open behavior; hooks never crash calling harness)
 # - INV-LLM-09: PASS (Machine-readable llms.txt index for AI agent and tool integration)
-# - INV-SLA-10: PASS (Binding Dual Security Response SLA: 48h Response, 5d Triage)
+# - INV-SLA-10: PASS (Targeted Dual Security Response SLA: 48h Response, 5d Triage)
 # =============================================================================

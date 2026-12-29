@@ -7,18 +7,13 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](pyproject.toml)
 [![Lizenz](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-259%20bestanden%20%7C%201%20%C3%BCbersprungen%20%7C%20260%20gesammelt-brightgreen)](#sec-12)
-[![Geprüft: 2026-12-16](https://img.shields.io/badge/gepr%C3%BCft-2026--12--16-blue.svg)](#sec-12)
 [![Notice](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Reiner%20Text-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Sicherheit](https://img.shields.io/badge/security-Local--First-green.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/security%20SLA-48h%20Antwort%20%7C%205t%20Triage-blue.svg)](SECURITY.md)
-[![Datenschutz](https://img.shields.io/badge/privacy-Zero--Egress-brightgreen.svg)](SECURITY.md)
 [![Code-Stil: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Ökosystem](https://img.shields.io/badge/ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Dachorganisation](https://img.shields.io/badge/umbrella-open--bricks-blueviolet.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](llms.txt)
-[![Drittanbieter: Geprüft](https://img.shields.io/badge/third--party-gepr%C3%BCft-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing-Log](https://img.shields.io/badge/marketing--log-2026--11--02-blue.svg)](MARKETING-LOG.txt)
 
 [English](README.md) | [Deutsch](README_de.md)
@@ -38,7 +33,7 @@ MemoryHooker verbindet lokale Wissensquellen (Markdown-Verzeichnisse, SQLite-FTS
 - [🏗️ Systemarchitektur & Visuelle Topologie](#systemarchitektur--visuelle-topologie)
 - [🔄 End-to-End Lebenszyklus-Sequenz](#end-to-end-lebenszyklus-sequenz)
 - [🎯 Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit)
-- [⚖️ Vergleichsmatrix gegenüber Alternativen](#vergleichsmatrix-gegenüber-alternativen)
+- [Eigenschaften im Überblick](#eigenschaften-im-überblick)
 - [🧠 Speicher-Backends & Ranking](#speicher-backends--ranking)
 - [🛡️ Governance- & Laufzeit-Invarianten](#governance---laufzeit-invarianten)
 - [🎛️ Betriebsmodi & Konfiguration](#betriebsmodi--konfiguration)
@@ -196,25 +191,24 @@ sequenceDiagram
 | **[PERSONA-03] Multi-Agenten-Schwarm-Orchestratoren & Kontext-Ingenieure** | Entwurf kollaborativer Multi-Agenten-Architekturen (BACH, USMC, Schwärme). | Konkurrierende Schreibzugriffe beschädigen den Zustand; verrauschte Sitzungsprotokolle überdecken kuratierte Architektur-Leitlinien. | Lese-Adapter für kuratierte USMC/Gardener-Datenbanken, Protokoll-Rauschfilterung und deterministische Multi-Quellen-Deduplizierung. |
 | **[PERSONA-04] Compliance-, Sicherheits- & Enterprise-DevOps-Beauftragte** | Regulierung unternehmensweiter KI-Sicherheitsgrenzen und Schutz vor Datenabfluss. | Prompts und Protokolle exponieren versehentlich API-Schlüssel, interne Pfade oder unkontrolliertes Zustands-Wachstum auf Entwicklergeräten. | Deterministische Regex-Redigierung sensibler Token und Pfade, feste Ausgabegrenzen, täglicher Zustands-Reset und transparente Prüfprotokolle. |
 
-**High-Intent Suchbegriffe & Themen-Tags:** `coding-agent-memory-hook`, `local-first-memory-retrieval`, `llm-agent-hook-reminders`, `claude-code-memory-integration`, `codex-hook-memory`, `zero-egress-ai-memory`, `sqlite-fts5-agent-memory`, `deterministic-context-injection`, `privacy-safe-llm-hook`, `usmc-memory-backend`.
 
 ---
 
 <a id="sec-05"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenüber-alternativen"></a>
-## Vergleichsmatrix gegenüber Alternativen
+## Eigenschaften im Überblick
 
-| Architektonisches Kriterium | Invarianten-Referenz | `memoryhooker` | Ad-hoc-Skripte | Cloud Vector DB RAG | Chat History Buffer | MemGPT / Letta |
-|:---|:---|:---|:---|:---|:---|:---|
-| **Lizenz & Open Source** | Open Source | **MIT (100% Frei)** | Unlizenziert | Kommerzielles SaaS | Integriert / Keine | Apache 2.0 / SaaS |
-| **Netzwerk-Egress & Datenschutz**| `INV-LOCAL-01` | **100% Zero-Egress (0 Sockets)**| Variabel | Cloud Vector DB RAG | Lokaler Speicher | Remote-Server / Cloud |
-| **Speicher-Mutierbarkeit** | `INV-READONLY-02` | **Strikter Lesezugriff (`mode=ro`)**| Unkontrolliert | Verwaltete Cloud | Flüchtiger Prompt | Schreib-/Lese-SQLite |
-| **Sicherheit & Privilegien** | `INV-UNPRIV-03` | **Unprivilegiert (`RunAsInvoker`)**| Unkontrolliert | API-Token-Risiko | Unbehandelt | Server / Daemon |
-| **Deterministische Redigierung** | `INV-REDACT-04` | **Ja (Token/Pfade -> `[redacted]`)**| Keine | Keine | Keine | Keine |
-| **Ausgabelängen-Obergrenzen** | `INV-BOUND-05` | **Konfigurierbare Grenzen** | Keine | Rohe Payload | Kontext-Limit | Komplexe Pagination |
-| **Deterministisches Änderungs-Gatter**| `INV-GATE-06` | **Ja (SHA-256 Unterdrückung)** | Keine | Keine | Keine | LLM-Eigenverwaltung |
-| **Sitzungsbegrenzung & Rate-Limit**| `INV-SPAM-07` | **Ja (Limits, Cooldown, TTL)**| Keine | Kostenlimits | Fenster-Abschneidung| Daemon-Ratenbegrenzung|
-| **Fehlertoleranz & Sicherheit** | `INV-FAILOPEN-08` | **Fail-Open (Kein Turn-Absturz)**| Fatale Fehler | Netzwerkfehler | Kontextverlust | Daemon-Absturz |
-| **Verbindliche Sicherheits-SLA**| `INV-SLA-10` | **Verbindliche 48h-SLA** | Keine | Kommerziell | Keine | Community Best Effort |
+| Architektonisches Kriterium | Invarianten-Referenz | `memoryhooker` |
+|:---|:---|:---|
+| **Lizenz & Open Source** | Open Source | **MIT (100% Frei)** |
+| **Netzwerk-Egress & Datenschutz**| `INV-LOCAL-01` | **100% Zero-Egress (0 Sockets)**|
+| **Speicher-Mutierbarkeit** | `INV-READONLY-02` | **Strikter Lesezugriff (`mode=ro`)**|
+| **Sicherheit & Privilegien** | `INV-UNPRIV-03` | **Unprivilegiert (`RunAsInvoker`)**|
+| **Deterministische Redigierung** | `INV-REDACT-04` | **Ja (Token/Pfade -> `[redacted]`)**|
+| **Ausgabelängen-Obergrenzen** | `INV-BOUND-05` | **Konfigurierbare Grenzen** |
+| **Deterministisches Änderungs-Gatter**| `INV-GATE-06` | **Ja (SHA-256 Unterdrückung)** |
+| **Sitzungsbegrenzung & Rate-Limit**| `INV-SPAM-07` | **Ja (Limits, Cooldown, TTL)**|
+| **Fehlertoleranz & Sicherheit** | `INV-FAILOPEN-08` | **Fail-Open (Kein Turn-Absturz)**|
+| **Angestrebte Sicherheits-SLA**| `INV-SLA-10` | **Angestrebte 48h-SLA** |
 
 ---
 
